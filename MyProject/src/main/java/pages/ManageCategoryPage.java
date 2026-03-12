@@ -10,12 +10,14 @@ import org.openqa.selenium.support.PageFactory;
 
 import constants.Constant;
 import utilities.FileUploadUtility;
+import utilities.PageUtility;
 import utilities.WaitUtility;
 
 public class ManageCategoryPage {
 	WebDriver driver;
 	FileUploadUtility file = new FileUploadUtility();
 	WaitUtility wait = new WaitUtility();
+	PageUtility page = new PageUtility();
 	
 	public ManageCategoryPage(WebDriver driver)
 	{
@@ -96,8 +98,7 @@ public class ManageCategoryPage {
 	
 	public ManageCategoryPage scrollDownAction()
 	{
-		JavascriptExecutor script = (JavascriptExecutor) driver;
-		script.executeScript("window.scrollBy(0,5000)","");
+		page.scrollDownAction();
 		return this;
 	}
 	
@@ -142,11 +143,9 @@ public class ManageCategoryPage {
 	
 	public ManageCategoryPage scrollDownActionToTable()
 	{
-		JavascriptExecutor script = (JavascriptExecutor) driver;
-		script.executeScript("arguments[0].scrollIntoView(true);",tablefirstcolumn.getFirst());
+		page.scrollDownActionToTable(tablefirstcolumn);
 		return this;
 	}
-	
 	
 	public boolean isAlertDisplayed()
 	{

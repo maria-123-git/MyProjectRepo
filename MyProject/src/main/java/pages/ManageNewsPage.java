@@ -8,11 +8,13 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
+import utilities.PageUtility;
 import utilities.WaitUtility;
 
 public class ManageNewsPage {
 	WebDriver driver;
 	WaitUtility wait = new WaitUtility();
+	PageUtility page = new PageUtility();
 
 	public ManageNewsPage(WebDriver driver) {
 		this.driver = driver;
@@ -85,8 +87,7 @@ public class ManageNewsPage {
 	
 	public ManageNewsPage scrollDownActionToTable()
 	{
-		JavascriptExecutor script = (JavascriptExecutor) driver;
-		script.executeScript("arguments[0].scrollIntoView(true);",tablefirstcolumn.getFirst());
+		page.scrollDownActionToTable(tablefirstcolumn);
 		return this;
 	}
 

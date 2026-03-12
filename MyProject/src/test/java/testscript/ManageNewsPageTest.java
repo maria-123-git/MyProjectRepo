@@ -39,7 +39,8 @@ public class ManageNewsPageTest extends Base{
 	  login.enterUsernameAndPassword(username, password);
 	  homepage = login.loginbutton();
 	  newspage = homepage.moreInfoButtonNews();
-	  newspage.searchButton().searchText("Breaking").searchWithValuesButton().scrollDownActionToTable();
+	  String newsfield = "Breaking";
+	  newspage.searchButton().searchText(newsfield).searchWithValuesButton().scrollDownActionToTable();
 	  String expected = "Breaking";
 	  String actual = newspage.checkTheGivenNewsPresentInTable("Breaking");
 	  Assert.assertEquals(actual, expected, Constant.ERRORMESSAGEFORSEARCH);

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-11T11:32:19 IST" name="Suite" finished-at="2026-03-11T11:33:12 IST" duration-ms="52942">
+    <groups>
+    </groups>
+    <test started-at="2026-03-11T11:32:19 IST" name="chromeTest" finished-at="2026-03-11T11:32:27 IST" duration-ms="8499">
+      <class name="testscript.HomePageTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.String)[pri:0, instance:testscript.HomePageTest@3aa078fd]" started-at="2026-03-11T11:32:19 IST" name="beforeMethod" finished-at="2026-03-11T11:32:24 IST" duration-ms="4993" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyValidUsernameAndPasswordGetsLoggedOut()[pri:0, instance:testscript.HomePageTest@3aa078fd]" started-at="2026-03-11T11:32:24 IST" name="verifyValidUsernameAndPasswordGetsLoggedOut" description="Verify valid username and password gets logged out" finished-at="2026-03-11T11:32:27 IST" duration-ms="3228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidUsernameAndPasswordGetsLoggedOut -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testscript.HomePageTest@3aa078fd]" started-at="2026-03-11T11:32:27 IST" name="afterMethod" finished-at="2026-03-11T11:32:27 IST" duration-ms="233" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyValidUsernameAndPasswordGetsLoggedOut status=SUCCESS method=HomePageTest.verifyValidUsernameAndPasswordGetsLoggedOut()[pri:0, instance:testscript.HomePageTest@3aa078fd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- testscript.HomePageTest -->
+    </test> <!-- chromeTest -->
+    <test started-at="2026-03-11T11:32:28 IST" name="edgeTest" finished-at="2026-03-11T11:32:33 IST" duration-ms="5469">
+      <class name="testscript.HomePageTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.String)[pri:0, instance:testscript.HomePageTest@53f3bdbd]" started-at="2026-03-11T11:32:28 IST" name="beforeMethod" finished-at="2026-03-11T11:32:31 IST" duration-ms="3913" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyValidUsernameAndPasswordGetsLoggedOut()[pri:0, instance:testscript.HomePageTest@53f3bdbd]" started-at="2026-03-11T11:32:31 IST" name="verifyValidUsernameAndPasswordGetsLoggedOut" description="Verify valid username and password gets logged out" finished-at="2026-03-11T11:32:33 IST" duration-ms="1318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidUsernameAndPasswordGetsLoggedOut -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testscript.HomePageTest@53f3bdbd]" started-at="2026-03-11T11:32:33 IST" name="afterMethod" finished-at="2026-03-11T11:32:33 IST" duration-ms="233" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyValidUsernameAndPasswordGetsLoggedOut status=SUCCESS method=HomePageTest.verifyValidUsernameAndPasswordGetsLoggedOut()[pri:0, instance:testscript.HomePageTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- testscript.HomePageTest -->
+    </test> <!-- edgeTest -->
+    <test started-at="2026-03-11T11:32:33 IST" name="firefoxTest" finished-at="2026-03-11T11:33:12 IST" duration-ms="38623">
+      <class name="testscript.HomePageTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.String)[pri:0, instance:testscript.HomePageTest@7d61eb55]" started-at="2026-03-11T11:32:33 IST" name="beforeMethod" finished-at="2026-03-11T11:33:09 IST" duration-ms="36034" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyValidUsernameAndPasswordGetsLoggedOut()[pri:0, instance:testscript.HomePageTest@7d61eb55]" started-at="2026-03-11T11:33:09 IST" name="verifyValidUsernameAndPasswordGetsLoggedOut" description="Verify valid username and password gets logged out" finished-at="2026-03-11T11:33:10 IST" duration-ms="1124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidUsernameAndPasswordGetsLoggedOut -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testscript.HomePageTest@7d61eb55]" started-at="2026-03-11T11:33:10 IST" name="afterMethod" finished-at="2026-03-11T11:33:12 IST" duration-ms="1433" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyValidUsernameAndPasswordGetsLoggedOut status=SUCCESS method=HomePageTest.verifyValidUsernameAndPasswordGetsLoggedOut()[pri:0, instance:testscript.HomePageTest@7d61eb55] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- testscript.HomePageTest -->
+    </test> <!-- firefoxTest -->
+  </suite> <!-- Suite -->
+</testng-results>

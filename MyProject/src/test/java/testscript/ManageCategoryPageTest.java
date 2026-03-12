@@ -43,7 +43,8 @@ public class ManageCategoryPageTest extends Base{
 	  homepage = login.loginbutton();
 	  homepage.scrollDownActionToMoreInfoCategoryButton();
 	  managecategorypage = homepage.moreInfoButtonCategory();
-	  managecategorypage.searchButton().categorySearchfield("Rose").searchwithvaluesButton().scrollDownActionToTable();
+	  String categoryname = "Rose";
+	  managecategorypage.searchButton().categorySearchfield(categoryname).searchwithvaluesButton().scrollDownActionToTable();
       String expected = "Rose";
       String actual = managecategorypage.checkTheGivenNameInFirstColumn("Rose");
       Assert.assertEquals(actual, expected, Constant.ERRORMESSAGEFORSEARCH);

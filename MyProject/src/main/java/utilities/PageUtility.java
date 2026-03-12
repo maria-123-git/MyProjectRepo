@@ -1,9 +1,14 @@
 package utilities;
 
+import java.util.List;
+
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.Select;
+
+import pages.ManageCategoryPage;
 
 public class PageUtility {
 	WebDriver driver;
@@ -42,6 +47,18 @@ public class PageUtility {
 	{
 		Select select = new Select(element);
 		select.selectByValue(value);
+	}
+	
+	public void scrollDownActionToTable(List<WebElement> element)
+	{
+		JavascriptExecutor script = (JavascriptExecutor) driver;
+		script.executeScript("arguments[0].scrollIntoView(true);",element.getFirst());
+	}
+	
+	public void scrollDownAction()
+	{
+		JavascriptExecutor script = (JavascriptExecutor) driver;
+		script.executeScript("window.scrollBy(0,5000)","");
 	}
 
 }

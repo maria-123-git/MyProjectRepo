@@ -158,8 +158,7 @@ public class UserAdminPage {
 	
 	public UserAdminPage scrollDownActionToTable()
 	{
-		JavascriptExecutor script = (JavascriptExecutor) driver;
-		script.executeScript("arguments[0].scrollIntoView(true);",tablefirstcolumn.getFirst());
+		utility.scrollDownActionToTable(tablefirstcolumn);
 		return this;
 	}
 	
